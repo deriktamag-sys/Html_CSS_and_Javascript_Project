@@ -1,0 +1,50 @@
+{
+  "html": [
+    {"question":"What is HTML mainly used for?","options":["Styling a page","Describing page structure and meaning","Running database queries","Editing images"],"answer":"Describing page structure and meaning","explanation":"HTML labels the structure and meaning of web content."},
+    {"question":"Which element is the main page heading?","options":["<p>","<h1>","<small>","<strong>"],"answer":"<h1>","explanation":"Use a clear h1 for the page's main heading."},
+    {"question":"Which of these is a void element?","options":["<section>","<p>","<img>","<h2>"],"answer":"<img>","explanation":"img has no closing tag; it is a void element."},
+    {"question":"Where does the page title that appears in the browser tab belong?","options":["Inside the body","Inside the head","Inside a footer","Inside a table"],"answer":"Inside the head","explanation":"The title element is metadata placed in the document head."},
+    {"question":"When is an ordered list (ol) the better choice?","options":["When order does not matter","When the sequence matters","When you need a paragraph","When you need a form label"],"answer":"When the sequence matters","explanation":"An ordered list communicates meaningful sequence, such as steps."},
+    {"question":"Which attribute tells an anchor where to go?","options":["src","alt","href","scope"],"answer":"href","explanation":"href contains the destination of a link."},
+    {"question":"What should meaningful images include for screen reader users?","options":["A table row","Useful alt text","A CSS class only","A title heading"],"answer":"Useful alt text","explanation":"Alt text communicates an image's purpose when it cannot be seen."},
+    {"question":"What is an appropriate use for an HTML table?","options":["Making two columns for page layout","Presenting a timetable","Adding padding to a card","Building a navigation bar"],"answer":"Presenting a timetable","explanation":"Tables are for data that belongs in rows and columns, not page layout."},
+    {"question":"For a label to connect to an input, what must match?","options":["The label's for and input's id","The label's class and input's name","The page title and input's type","The input's value and label text"],"answer":"The label's for and input's id","explanation":"The label's for value must exactly match the control's id."},
+    {"question":"Is the required attribute enough to secure submitted data?","options":["Yes, browsers cannot bypass it","No, browser validation is not a security boundary","Only on mobile devices","Only when used with a table"],"answer":"No, browser validation is not a security boundary","explanation":"Client-side validation improves usability; a server must validate submitted data too."}
+  ],
+  "css": [
+    {"question":"What is CSS mainly responsible for?","options":["Page structure","Presentation and layout","Database storage","Sending email"],"answer":"Presentation and layout","explanation":"HTML gives structure; CSS controls how that structure looks and is arranged."},
+    {"question":"Which selector matches class=\"card\"?","options":["#card",".card","card()","*card"],"answer":".card","explanation":"A dot introduces a class selector."},
+    {"question":"If two equally specific rules set the same property, which usually wins?","options":["The earlier rule","The later rule","The shorter rule","The rule with more whitespace"],"answer":"The later rule","explanation":"Source order breaks a tie when other cascade factors are equal."},
+    {"question":"Which unit is relative to the root font size?","options":["px","rem","vh","fr"],"answer":"rem","explanation":"rem is based on the root element's font size."},
+    {"question":"Which box-model layer sits between content and border?","options":["Margin","Padding","Viewport","Track"],"answer":"Padding","explanation":"From inside out the box model is content, padding, border, and margin."},
+    {"question":"Which layer is outside the border and is transparent?","options":["Content","Padding","Margin","Grid"],"answer":"Margin","explanation":"Margin is the outer spacing around an element's border."},
+    {"question":"Flexbox is designed primarily for which kind of layout?","options":["One-dimensional arrangement","Database tables","Image compression","Document metadata"],"answer":"One-dimensional arrangement","explanation":"Flexbox arranges items along one main axis at a time."},
+    {"question":"CSS Grid is especially useful when you need to align…","options":["Rows and columns together","One icon only","A single line of text","Browser metadata"],"answer":"Rows and columns together","explanation":"Grid is a two-dimensional layout model."},
+    {"question":"What does a media query let CSS respond to?","options":["A screen or viewport condition","An HTML comment","A Python variable","A database row"],"answer":"A screen or viewport condition","explanation":"Media queries apply styles when conditions such as viewport width match."},
+    {"question":"Which is a useful page-polish accessibility check from the notes?","options":["Text contrast","More !important rules","Visual order only","Fixed widths everywhere"],"answer":"Text contrast","explanation":"Readable contrast helps people distinguish text from its background."}
+  ],
+  "javascript": [
+    {"question":"What does JavaScript add to a web page?","options":["Structure only","Interactive behavior","Image file paths","HTML comments"],"answer":"Interactive behavior","explanation":"JavaScript handles behavior such as clicks, validation, and dynamic updates."},
+    {"question":"When should you usually use const?","options":["When you will not reassign the binding","When the value must change every time","Only inside an object","Whenever you need a loop"],"answer":"When you will not reassign the binding","explanation":"Use const by default; use let when reassignment is needed."},
+    {"question":"What does 5 === '5' evaluate to?","options":["true","false","5","An error"],"answer":"false","explanation":"Strict equality compares both value and type without converting them."},
+    {"question":"What does a function's return statement do?","options":["Repeats a loop","Sends a result back to the caller","Selects an HTML element","Creates an event"],"answer":"Sends a result back to the caller","explanation":"return provides a value to the code that called the function."},
+    {"question":"What is a parameter?","options":["An input name in a function definition","The browser address","A CSS color","An HTML closing tag"],"answer":"An input name in a function definition","explanation":"An argument is the value passed for a function parameter."},
+    {"question":"What is the index of the first array item?","options":["0","1","-1","It has no index"],"answer":"0","explanation":"JavaScript arrays use zero-based indexes."},
+    {"question":"Which array method keeps items that pass a condition?","options":["map()","filter()","push()","join()"],"answer":"filter()","explanation":"filter() returns the items whose callback condition is true."},
+    {"question":"How does an object store related data?","options":["Only as an ordered row","As named key-value properties","Only as CSS rules","As HTML tags"],"answer":"As named key-value properties","explanation":"Objects group values under named properties."},
+    {"question":"Which property is a good choice for changing plain text in a selected element?","options":["textContent","innerHeight","fileName","zIndex"],"answer":"textContent","explanation":"textContent reads or sets an element's text without treating it as HTML markup."},
+    {"question":"Why can one parent listener handle clicks on many list items?","options":["Events bubble to parent elements","Arrays automatically add listeners","CSS creates JavaScript","The page title is shared"],"answer":"Events bubble to parent elements","explanation":"Event delegation uses bubbling and event.target to identify the clicked child."}
+  ],
+  "python": [
+    {"question":"Which function displays a value in the Python console?","options":["show()","print()","writeLine()","displayHTML()"],"answer":"print()","explanation":"print() displays values on the screen or console."},
+    {"question":"Which character starts a Python comment?","options":["//","#","<!--","**"],"answer":"#","explanation":"Python single-line comments begin with #."},
+    {"question":"Which value has the integer type?","options":["5.8","'5'","5","True"],"answer":"5","explanation":"5 is an integer; 5.8 is a float and '5' is a string."},
+    {"question":"What does 7 / 2 produce in Python?","options":["3","3.5","1","72"],"answer":"3.5","explanation":"The / operator performs division and returns a decimal result."},
+    {"question":"What does 7 // 2 produce?","options":["3","3.5","1","49"],"answer":"3","explanation":"Floor division // returns the whole-number floor of the division."},
+    {"question":"Which operator compares two values for equality?","options":["=","==",":=","->"],"answer":"==","explanation":"= assigns a value; == compares two values."},
+    {"question":"What marks the block of code under an if statement?","options":["Parentheses only","Indentation","A closing HTML tag","A semicolon"],"answer":"Indentation","explanation":"Python indentation defines the statements inside a block."},
+    {"question":"What values does range(1, 4) produce?","options":["1, 2, 3","1, 2, 3, 4","0, 1, 2, 3","4 only"],"answer":"1, 2, 3","explanation":"The start is included and the stop value is excluded."},
+    {"question":"What does break do inside a loop?","options":["Skips just the current round","Exits the loop","Starts a function","Changes a list to a tuple"],"answer":"Exits the loop","explanation":"continue skips one round; break exits the loop."},
+    {"question":"Which collection stores key-value pairs?","options":["List","Tuple","Set","Dictionary"],"answer":"Dictionary","explanation":"A dictionary stores values under unique keys."}
+  ]
+}

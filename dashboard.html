@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Your dashboard — DevStart</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <script defer src="assets/js/app.js"></script>
+    <script defer src="assets/js/theme.js"></script>
+    <script defer src="assets/js/progress.js"></script>
+    <script defer src="assets/js/dashboard.js"></script>
+</head>
+<body>
+    <header id="site-nav"></header>
+    <main class="dashboard-shell wrap">
+        <section class="dashboard-banner">
+            <div class="dashboard-welcome">
+                <span class="eyebrow">YOUR PERSONAL LEARNING SPACE</span>
+                <h1>Welcome back<span class="wave">✳</span></h1>
+                <p>Every little step adds up. Here's how far you've come.</p>
+                <a id="continue-learning" class="btn btn-white" href="courses.html">
+                    Pick up where you left off <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            <img src="assets/images/dashboard-banner.png" alt="Illustration of a learning progress dashboard">
+        </section>
+
+        <section class="stats-grid">
+            <article class="stat-card">
+                <span class="stat-icon lilac"><i class="fa-solid fa-book-open"></i></span>
+                <div>
+                    <small>LESSONS COMPLETED</small>
+                    <strong id="stat-lessons">0</strong>
+                </div>
+                <span class="stat-caption">little wins so far</span>
+            </article>
+            <article class="stat-card">
+                <span class="stat-icon peach"><i class="fa-solid fa-circle-check"></i></span>
+                <div>
+                    <small>QUIZZES COMPLETED</small>
+                    <strong id="stat-quizzes">0</strong>
+                </div>
+                <span class="stat-caption">practice rounds</span>
+            </article>
+            <article class="stat-card">
+                <span class="stat-icon mint"><i class="fa-solid fa-bullseye"></i></span>
+                <div>
+                    <small>AVERAGE SCORE</small>
+                    <strong id="stat-score">—</strong>
+                </div>
+                <span class="stat-caption">across your quizzes</span>
+            </article>
+            <article class="stat-card">
+                <span class="stat-icon sky"><i class="fa-solid fa-chart-pie"></i></span>
+                <div>
+                    <small>CURRENT PROGRESS</small>
+                    <strong id="stat-progress">0%</strong>
+                </div>
+                <span class="stat-caption">across all courses</span>
+            </article>
+        </section>
+
+        <section class="progress-panel">
+            <div class="panel-heading">
+                <div>
+                    <span class="eyebrow">YOUR LEARNING PATH</span>
+                    <h2>Progress by course</h2>
+                </div>
+                <a href="courses.html" class="text-link">
+                    Browse courses <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            <div id="course-progress-list" class="course-progress-list"></div>
+        </section>
+
+        <section class="dashboard-bottom">
+            <div class="continue-card">
+                <div class="continue-icon"><i class="fa-solid fa-forward-step"></i></div>
+                <div>
+                    <span class="eyebrow">READY WHEN YOU ARE</span>
+                    <h3>Keep your momentum going.</h3>
+                    <p>Your next lesson is waiting. Come back whenever you're ready.</p>
+                    <a id="next-lesson-link" href="courses.html" class="text-link">
+                        Continue learning <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="quiz-prompt">
+                <span class="feature-icon lemon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                <h3>Want a quick win?</h3>
+                <p>Try a short quiz to see what you remember.</p>
+                <a class="btn btn-outline" href="quiz.html">
+                    Take a quick quiz <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer id="site-footer"></footer>
+</body>
+</html>
+

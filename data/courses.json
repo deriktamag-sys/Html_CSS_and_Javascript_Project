@@ -1,0 +1,8 @@
+{
+  "courses": [
+    {"id":"html","name":"HTML: Beginner to Forms","short":"HTML","icon":"fa-html5","color":"#f97316","description":"Go from a valid first page to accessible forms and structured data.","level":"Beginner","lessons":11,"minutes":180,"quizQuestions":10,"notesFile":"notes/current/Devstart_HTML_Course_Notes_and_Structure.docx","notesLabel":"Download HTML notes"},
+    {"id":"css","name":"CSS for Beginners","short":"CSS","icon":"fa-css3-alt","color":"#3b82f6","description":"Build layouts with selectors, Flexbox, Grid, and responsive styles.","level":"Beginner","lessons":12,"minutes":210,"quizQuestions":10,"notesFile":"notes/current/DevStart-CSS-Course-Notes.docx","notesLabel":"Download CSS notes"},
+    {"id":"javascript","name":"JavaScript: Basics to Events","short":"JavaScript","icon":"fa-js","color":"#eab308","description":"Learn the language basics, work with the DOM, and handle events.","level":"Beginner","lessons":10,"minutes":200,"quizQuestions":10,"notesFile":"notes/current/DevStart-JavaScript-Course-Notes.docx","notesLabel":"Download JavaScript notes"},
+    {"id":"python","name":"Python: Basics to Collections","short":"Python","icon":"fa-python","color":"#2563eb","description":"Start with variables and decisions, then organize data with collections.","level":"Beginner","lessons":10,"minutes":190,"quizQuestions":10,"notesFile":"notes/current/DevStart-Python-Course-Notes.docx","notesLabel":"Download Python notes"}
+  ]
+}

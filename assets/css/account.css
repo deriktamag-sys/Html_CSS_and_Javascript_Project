@@ -1,0 +1,234 @@
+.account-shell {
+  min-height:calc(100vh - 160px);
+  display:grid;
+  grid-template-columns:minmax(0,520px) minmax(260px,1fr);
+  align-items:center;
+  justify-content:center;
+  gap:74px;
+  padding-block:58px
+}
+.account-card {
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:24px;
+  padding:34px;
+  box-shadow:var(--shadow)
+}
+.account-intro h1 {
+  font-size:32px;
+  line-height:1.16;
+  margin:8px 0 10px
+}
+.account-intro p {
+  font-size:13px;
+  color:var(--muted);
+  margin:0
+}
+.local-demo-note {
+  display:flex;
+  align-items:flex-start;
+  gap:11px;
+  padding:12px 13px;
+  margin:20px 0;
+  background:#fff7df;
+  border:1px solid #f4e6b7;
+  border-radius:13px;
+  color:#7a6327
+}
+.local-demo-note>i {
+  padding-top:2px
+}
+.local-demo-note p {
+  margin:0;
+  font-size:11px;
+  line-height:1.55
+}
+.local-demo-note strong {
+  font-size:11px
+}
+.account-tabs {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  border-bottom:1px solid var(--line);
+  margin-bottom:16px
+}
+.account-tab {
+  padding:12px 8px;
+  background:transparent;
+  color:var(--muted);
+  border:0;
+  border-bottom:2px solid transparent;
+  font-size:13px;
+  font-weight:700;
+  cursor:pointer
+}
+.account-tab.active {
+  color:var(--primary);
+  border-color:var(--primary)
+}
+.auth-status {
+  min-height:18px;
+  margin:0 0 8px;
+  color:#af4250;
+  font-size:12px
+}
+.auth-status.success {
+  color:#2a8c62
+}
+.account-panel form {
+  display:grid;
+  gap:9px
+}
+.account-panel label {
+  font-size:12px;
+  font-weight:700;
+  margin-top:5px
+}
+.account-panel input {
+  width:100%;
+  height:46px;
+  border:1px solid var(--line);
+  border-radius:11px;
+  padding:0 13px;
+  background:var(--paper);
+  color:var(--ink);
+  outline:0;
+  font-size:13px
+}
+.account-panel input:focus {
+  border-color:#8b82f3;
+  box-shadow:0 0 0 3px #4f46e51a
+}
+.password-field {
+  position:relative
+}
+.password-field input {
+  padding-right:48px
+}
+.password-toggle {
+  position:absolute;
+  right:5px;
+  top:5px;
+  width:36px;
+  height:36px;
+  border:0;
+  border-radius:9px;
+  color:var(--muted);
+  background:transparent;
+  cursor:pointer
+}
+.password-toggle:hover {
+  background:var(--line);
+  color:var(--ink)
+}
+.account-submit {
+  width:100%;
+  margin-top:9px
+}
+.account-submit:disabled {
+  opacity:.65;
+  cursor:wait
+}
+.account-switch-copy {
+  font-size:12px;
+  text-align:center;
+  color:var(--muted);
+  margin:16px 0 0
+}
+.inline-switch {
+  border:0;
+  background:transparent;
+  color:var(--primary);
+  font-size:12px;
+  font-weight:700;
+  cursor:pointer;
+  padding:0
+}
+.password-rules {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:5px 10px;
+  padding:3px 0 6px;
+  margin:0;
+  list-style:none;
+  color:var(--muted);
+  font-size:10px
+}
+.password-rules li::before {
+  content:'○';
+  margin-right:6px;
+  color:#aaa
+}
+.password-rules li.valid {
+  color:#328b63
+}
+.password-rules li.valid::before {
+  content:'✓';
+  color:#328b63;
+  font-weight:800
+}
+.account-side-note {
+  max-width:330px
+}
+.account-side-icon {
+  width:56px;
+  height:56px;
+  border-radius:18px;
+  background:#eeecff;
+  color:var(--primary);
+  display:grid;
+  place-items:center;
+  font-size:22px;
+  margin-bottom:19px
+}
+.account-side-note h2 {
+  font-size:28px;
+  margin-bottom:8px
+}
+.account-side-note p {
+  font-size:14px;
+  color:var(--muted);
+  margin-bottom:16px
+}
+.dark-theme .local-demo-note {
+  background:#3a3422;
+  border-color:#51472c;
+  color:#dfcb8c
+}
+@media(max-width:900px) {
+  .account-shell {
+    grid-template-columns:minmax(0,560px);
+    gap:28px
+  }
+  .account-side-note {
+    max-width:560px;
+    margin:0 auto
+  }
+  .account-side-icon {
+    display:none
+  }
+}
+@media(max-width:600px) {
+  .account-shell {
+    width:calc(100% - 30px);
+    padding-block:30px;
+    gap:18px
+  }
+  .account-card {
+    padding:24px 19px;
+    border-radius:19px
+  }
+  .account-intro h1 {
+    font-size:27px
+  }
+  .account-side-note {
+    padding:0 5px
+  }
+  .account-side-note h2 {
+    font-size:22px
+  }
+  .password-rules {
+    grid-template-columns:1fr 1fr;
+    font-size:9px
+  }
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Course quizzes — DevStart</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/quiz.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <script defer src="assets/js/app.js"></script>
+    <script defer src="assets/js/theme.js"></script>
+    <script defer src="assets/js/progress.js"></script>
+    <script defer src="assets/js/quiz.js"></script>
+</head>
+<body>
+    <header id="site-nav"></header>
+
+    <main class="quiz-shell wrap">
+        <section class="quiz-banner">
+            <div>
+                <span class="eyebrow">PRACTICE ONE COURSE AT A TIME</span>
+                <h1>Build your <span>confidence.</span></h1>
+                <p>Choose a course for a 10-question quiz with feedback after each answer.</p>
+            </div>
+            <img src="assets/images/quiz-banner.png" alt="Illustration of a quiz notebook and trophy">
+        </section>
+
+        <section class="quiz-picker-section" aria-labelledby="quiz-picker-title">
+            <div class="quiz-picker-heading">
+                <div>
+                    <span class="eyebrow">COURSE QUIZZES</span>
+                    <h2 id="quiz-picker-title">Choose what to practice</h2>
+                </div>
+                <span class="quiz-total-label">40 questions across 4 courses</span>
+            </div>
+            <div id="quiz-course-list" class="quiz-course-list" aria-live="polite"></div>
+        </section>
+
+        <section class="quiz-card" id="quiz-card" aria-label="Selected course quiz" hidden>
+            <div class="quiz-selected-heading">
+                <div>
+                    <span class="quiz-label"><i class="fa-solid fa-sparkles" aria-hidden="true"></i> <span id="quiz-course-name">COURSE CHECK</span></span>
+                    <h2 id="quiz-question">Loading questions…</h2>
+                </div>
+                <span id="quiz-progress-label">Question 1 of 10</span>
+            </div>
+            <div class="progress-track"><span id="quiz-progress-bar"></span></div>
+            <div id="quiz-stage">
+                <div id="quiz-options" class="quiz-options"></div>
+                <div class="quiz-controls">
+                    <span id="quiz-feedback" aria-live="polite"></span>
+                    <button id="quiz-next" class="btn btn-primary" type="button" disabled>Next question <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                </div>
+            </div>
+            <div id="quiz-result" class="quiz-result" hidden></div>
+        </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+</body>
+</html>

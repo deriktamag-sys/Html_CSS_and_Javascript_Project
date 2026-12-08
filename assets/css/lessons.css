@@ -1,0 +1,201 @@
+.lesson-shell {
+  padding-top:28px
+}
+.back-link {
+  color:var(--muted);
+  font-size:12px;
+  font-weight:600
+}
+.back-link i {
+  margin-right:6px
+}
+.lesson-layout {
+  display:grid;
+  grid-template-columns:255px minmax(0,1fr);
+  gap:35px;
+  margin-top:22px
+}
+.lesson-sidebar {
+  position:sticky;
+  top:100px;
+  height:max-content;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:16px
+}
+.sidebar-course {
+  display:flex;
+  gap:11px;
+  align-items:center;
+  padding:4px 3px 16px;
+  border-bottom:1px solid var(--line)
+}
+.sidebar-course .course-mark {
+  width:39px;
+  height:39px;
+  font-size:19px
+}
+.sidebar-course div {
+  display:grid
+}
+.sidebar-course small {
+  font-size:8px;
+  letter-spacing:1px;
+  color:var(--muted)
+}
+.sidebar-course strong {
+  font-size:12px
+}
+.lesson-nav {
+  padding:12px 0
+}
+.lesson-nav a {
+  display:flex;
+  gap:11px;
+  align-items:center;
+  padding:10px 9px;
+  border-radius:10px;
+  color:var(--muted);
+  font-size:11px
+}
+.lesson-nav a:hover,.lesson-nav a.active {
+  color:var(--primary);
+  background:#f1efff
+}
+.lesson-nav a.done .lesson-dot {
+  background:#6bc192;
+  color:#fff;
+  border-color:#6bc192
+}
+.lesson-dot {
+  width:20px;
+  height:20px;
+  border:1px solid var(--line);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-size:9px;
+  flex:none
+}
+.sidebar-notes {
+  display:block;
+  border-top:1px solid var(--line);
+  padding:14px 3px 3px;
+  color:var(--primary);
+  font-size:11px;
+  font-weight:700
+}
+.sidebar-notes i {
+  margin-right:7px
+}
+.lesson-content {
+  max-width:760px;
+  padding:12px 0 70px
+}
+.lesson-kicker {
+  display:flex;
+  gap:10px;
+  align-items:center;
+  color:var(--primary);
+  font-size:10px;
+  letter-spacing:1px;
+  font-weight:800
+}
+.lesson-content h1 {
+  font-size:42px;
+  line-height:1.2;
+  margin:12px 0
+}
+.lesson-content .lesson-intro {
+  color:var(--muted);
+  font-size:16px;
+  line-height:1.8;
+  max-width:680px
+}
+.lesson-section {
+  margin-top:35px
+}
+.lesson-section h2 {
+  font-size:20px;
+  margin-bottom:10px
+}
+.lesson-section p {
+  color:var(--muted);
+  font-size:14px
+}
+.code-block {
+  position:relative;
+  background:#24243a;
+  color:#f1efff;
+  border-radius:16px;
+  padding:22px 24px;
+  overflow:auto;
+  font:13px/1.7 'Cascadia Code',Consolas,monospace;
+  white-space:pre-wrap
+}
+.code-copy {
+  position:absolute;
+  right:12px;
+  top:11px;
+  background:#393951;
+  color:#d6d2f8;
+  border:0;
+  border-radius:7px;
+  padding:5px 9px;
+  font-size:9px;
+  cursor:pointer
+}
+.practice-card {
+  background:#f0eefb;
+  border:1px solid #e3dffc;
+  border-radius:15px;
+  padding:18px;
+  display:flex;
+  gap:12px
+}
+.practice-card i {
+  color:#8b70d8;
+  margin-top:3px
+}
+.practice-card p {
+  margin:0;
+  color:#5d5b79
+}
+.lesson-actions {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:30px
+}
+.lesson-complete {
+  background:#32966c;
+  color:white
+}
+.lesson-nav-next {
+  margin-left:auto
+}
+.viva-card {
+  border:1px solid #e4e0f9;
+  background:#faf9ff;
+  border-radius:15px;
+  padding:17px 19px
+}
+.viva-card strong {
+  font-size:12px;
+  color:var(--primary)
+}
+.viva-card p {
+  margin:6px 0 0;
+  color:var(--muted);
+  font-size:13px
+}
+.viva-section h2 i {
+  color:var(--primary);
+  font-size:16px;
+  margin-right:6px
+}
+.dark-theme .viva-card {
+  background:#27263b;
+  border-color:#393653
+}
